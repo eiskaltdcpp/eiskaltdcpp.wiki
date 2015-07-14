@@ -30,5 +30,5 @@ If a GUI application crashes while running under `gdb`, it looks like window sto
 
 So after crash you:
 * remember actions which lead to crash
-* make [new issue](https://github.com/eiskaltdcpp/eiskaltdcpp/issues/)
-* attach file ~/bt.log in issue
+* copy text from file ~/bt.log in https://gist.github.com/
+* make [new issue](https://github.com/eiskaltdcpp/eiskaltdcpp/issues/) and attach link to https://gist.github.com/
