@@ -14,6 +14,7 @@ If you are using Debian/Ubuntu install all the required dependencies (list of al
 * `sudo apt-get build-dep eiskaltdcpp`
 * `sudo apt-get install qtmultimedia5-dev`
 * `sudo apt-get install libboost-all-dev`
+* `sudo apt-get install libqt5webkit5-dev`
 
 Run the cmake-utility, it would locate all the libraries required and generate a Makefile:
 * `cmake -DCMAKE_BUILD_TYPE=Debug ..`
