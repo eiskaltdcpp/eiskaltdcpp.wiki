@@ -13,6 +13,7 @@ Next create and go into a build directory:
 If you are using Debian/Ubuntu install all the required dependencies (list of all required dependencies is given in the file [INSTALL](https://raw.githubusercontent.com/eiskaltdcpp/eiskaltdcpp/master/INSTALL)):
 * `sudo apt-get build-dep eiskaltdcpp`
 * `sudo apt-get install qtmultimedia5-dev`
+* `sudo apt-get install libboost-all-dev`
 
 Run the cmake-utility, it would locate all the libraries required and generate a Makefile:
 * `cmake -DCMAKE_BUILD_TYPE=Debug ..`
