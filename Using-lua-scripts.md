@@ -1,6 +1,14 @@
-Lua scripts is found in:
-* for Linux: /usr/share/eiskaltdcpp/luascripts
-* for Windows: C:\Program Files (x86)\EiskaltDC++\resources\luascripts
+Lua scripts should be placed to:
+* in Linux:
+  * /usr/share/eiskaltdcpp/luascripts/
+  * ~/.config/eiskaltdc++/luascripts/
+* in macOS:
+  * /Applications/EiskaltDC++.app/luascripts/
+  * ~/.config/eiskaltdc++/
+* in Windows:
+  * C:\Program Files\EiskaltDC++\resources\luascripts\
+  * C:\Program Files (x86)\EiskaltDC++\resources\luascripts\
+  * D:\Path to portable version of EiskaltDC++\resources\luascripts\
 
 By default lua is disabled. To enable lua send in chat command:
 * `/dcpps UseLua 1`
