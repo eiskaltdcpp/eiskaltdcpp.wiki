@@ -4,7 +4,7 @@ Lua scripts should be placed to:
   * ~/.config/eiskaltdc++/luascripts/
 * in macOS:
   * /Applications/EiskaltDC++.app/luascripts/
-  * ~/.config/eiskaltdc++/
+  * ~/.config/eiskaltdc++/luascripts/
 * in Windows:
   * C:\Program Files\EiskaltDC++\resources\luascripts\
   * C:\Program Files (x86)\EiskaltDC++\resources\luascripts\
