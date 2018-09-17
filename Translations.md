@@ -1,4 +1,4 @@
-Full list of currently [available translations](https://www.transifex.com/projects/p/eiskaltdcpp/) and their status you can find on the Transifex web service.
+Full list of currently [available translations](https://www.transifex.com/tehnick/eiskaltdcpp/) and their status you can find on the Transifex web service.
 
 If you want to begin new translation or update an existing one you should simply [register](https://www.transifex.com/start/) at Transifex and contact with us using message system of Transifex site. And we will give you permission to edit the translation in our project.
 
