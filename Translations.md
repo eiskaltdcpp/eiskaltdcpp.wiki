@@ -8,6 +8,6 @@ You are free to choose the way in which you want to update the translation. For 
 
 Transifex has excellent [documentation](http://docs.transifex.com/).
 
-If you want use only web UI you do not need read anything because it is evident.
+If you want use only web UI you do not need read anything because it is very simple in usage.
 
 But if you want to use more features you can read about [API](http://docs.transifex.com/developer/api/) which allow download and upload translation files using console program `curl`. Or you can use special command-line program [transifex-client](http://docs.transifex.com/developer/client/).
