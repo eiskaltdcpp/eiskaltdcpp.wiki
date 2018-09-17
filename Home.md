@@ -6,4 +6,4 @@ Documentation for users:
 Documentation for contributors:
 
 * [Translations](https://github.com/eiskaltdcpp/eiskaltdcpp/wiki/Translations)
-* [How to make bugreport](https://github.com/eiskaltdcpp/eiskaltdcpp/wiki/How-to-make-bugreport)
+* [How to make bugreport](https://github.com/eiskaltdcpp/eiskaltdcpp/wiki/How-to-make-a-bug-report)
