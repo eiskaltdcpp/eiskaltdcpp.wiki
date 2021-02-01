@@ -9,5 +9,3 @@ You are free to choose the way in which you want to update the translation. For 
 Transifex has excellent [documentation](https://docs.transifex.com/).
 
 If you want to use only web UI you do not need to read anything because it is very simple in usage.
-
-But if you want to use more features you may use special command-line program [transifex-client](https://docs.transifex.com/client/introduction/) or you may use special [API](https://docs.transifex.com/api/introduction) which amongst other allow download and upload translation files using command-line tool `curl`.
